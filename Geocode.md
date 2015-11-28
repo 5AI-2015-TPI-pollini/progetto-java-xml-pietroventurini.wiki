@@ -1,0 +1,4 @@
+## Technologies
+* IDE: NetBeans
+
+
