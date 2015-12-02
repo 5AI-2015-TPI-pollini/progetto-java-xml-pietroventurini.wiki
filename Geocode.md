@@ -24,3 +24,8 @@ Then put the Address/Port and press 'Apply'
 
 #### Bugs
 OpenWeather API returns the same value for both Temperature and min/max.
+
+***
+
+## Diagrams
+* [UML](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-pietroventurini/blob/master/Diagrams/GeocodeUML.jpg)
