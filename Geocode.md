@@ -28,4 +28,5 @@ OpenWeather API returns the same value for both Temperature and min/max.
 ***
 
 ## Diagrams
-* [UML](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-pietroventurini/blob/master/Diagrams/GeocodeUML.jpg)
+* [UML](https://raw.githubusercontent.com/5AI-2015-TPI-pollini/progetto-java-xml-pietroventurini/master/Documentation/GeocodeUML.jpg)
+* [Use Case Diagram] (https://raw.githubusercontent.com/5AI-2015-TPI-pollini/progetto-java-xml-pietroventurini/master/Documentation/UseCaseDiagram.png)
